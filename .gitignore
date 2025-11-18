@@ -1,0 +1,31 @@
+## Bỏ qua thư mục biên dịch (Build results)
+[Bb]in/
+[Oo]bj/
+
+## Bỏ qua các file cấu hình người dùng (User-specific files)
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Bỏ qua thư mục tạm của Visual Studio (Visual Studio cache)
+.vs/
+.vscode/
+
+## Bỏ qua các file tạm và log
+*.log
+*.tmp
+*.cache
+
+## Bỏ qua file ảnh thumbnail của Windows
+Thumbs.db
+Desktop.ini
+
+## Bỏ qua thư mục packages (nếu dùng NuGet cũ, nhưng nên giữ file config)
+packages/
+!packages/build/
+*.nupkg
+
+## Các file ReSharper (nếu có dùng plugin này)
+_ReSharper*/
+*.DotSettings.user
